@@ -6,7 +6,7 @@
     ".": "./lib/index.js"
   },
   "types": "lib/index.d.ts",
-  "repository": "https://github.com/stoatchat/javascript-client-sdk",
+  "repository": "https://github.com/stoked/javascript-client-sdk",
   "author": "insert <insrt.uk>",
   "license": "MIT",
   "scripts": {
